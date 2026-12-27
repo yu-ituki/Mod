@@ -30,3 +30,6 @@ https://github.com/yu-ituki/Mod_Avaris2
 
 ## ◯HacknetのMod  
 https://github.com/yu-ituki/Mod_Hacknet  
+
+## ◯龍が如く8のMod  
+https://github.com/yu-ituki/Mod_LikeADragon8  

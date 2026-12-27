@@ -25,3 +25,6 @@
 [submodule "Mod_Hacknet"]
 	path = Mod_Hacknet
 	url = https://github.com/yu-ituki/Mod_Hacknet.git
+[submodule "Mod_LikeADragon8"]
+	path = Mod_LikeADragon8
+	url = https://github.com/yu-ituki/Mod_LikeADragon8.git
