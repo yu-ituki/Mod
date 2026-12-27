@@ -10,3 +10,18 @@
 [submodule "Mod_MHWs"]
 	path = Mod_MHWs
 	url = https://github.com/yu-ituki/Mod_MHWs.git
+[submodule "Mod_DREDGE"]
+	path = Mod_DREDGE
+	url = https://github.com/yu-ituki/Mod_DREDGE.git
+[submodule "Mod_LegendOfMortal"]
+	path = Mod_LegendOfMortal
+	url = https://github.com/yu-ituki/Mod_LegendOfMortal.git
+[submodule "Mod_10MillionPixels"]
+	path = Mod_10MillionPixels
+	url = https://github.com/yu-ituki/Mod_10MillionPixels.git
+[submodule "Mod_Avaris2"]
+	path = Mod_Avaris2
+	url = https://github.com/yu-ituki/Mod_Avaris2.git
+[submodule "Mod_Hacknet"]
+	path = Mod_Hacknet
+	url = https://github.com/yu-ituki/Mod_Hacknet.git
